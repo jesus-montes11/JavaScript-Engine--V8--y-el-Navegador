@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Platzi - JS Engine y el Navegador</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <h1>Platzi Video 🎬</h1>
+
+  <video id="video" controls width="600">
+    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+    Tu navegador no soporta video.
+  </video>
+
+  <div class="controles">
+    <button id="btnPlay">▶ Play / Pause</button>
+    <button id="btnMute">🔇 Mute / Unmute</button>
+  </div>
+
+  <hr />
+
+  <section>
+    <h2>📍 Geolocalización</h2>
+    <button id="btnGeo">Obtener mi ubicación</button>
+    <p id="geoResultado">—</p>
+  </section>
+
+  <hr />
+
+  <section>
+    <h2>💾 LocalStorage</h2>
+    <input type="text" id="inputNombre" placeholder="Escribe tu nombre" />
+    <button id="btnGuardar">Guardar</button>
+    <button id="btnLeer">Leer</button>
+    <button id="btnBorrar">Borrar</button>
+    <p id="storageResultado">—</p>
+  </section>
+
+  <!-- Scripts: defer para no bloquear el DOM -->
+  <script src="plugins/AutoPlay.js" defer></script>
+  <script src="plugins/AutoPause.js" defer></script>
+  <script src="MediaPlayer.js" defer></script>
+  <script src="index.js" defer></script>
+
+</body>
+</html>
